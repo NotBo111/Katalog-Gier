@@ -1,0 +1,31 @@
+body {
+
+    background-color:rgb(0, 0, 0);
+    color: rgb(0, 255, 0); 
+
+    font-family: New Times Roman, Times, serif;
+}   
+
+main {
+    width: 90%;
+    max-width: 1000px;
+
+    margin: 0 auto;
+}
+
+h1 {
+    color: rgb(0, 255, 0);
+}
+p {
+    line-height: 1.6;
+}
+
+section {
+    background-color: rgb(0, 0, 0);
+
+    margin: 20px 0;
+    padding: 20px;
+
+    border: 1px solid rgb(0, 255, 0);
+    border-radius: 8px;
+}
