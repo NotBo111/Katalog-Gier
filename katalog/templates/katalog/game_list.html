@@ -1,0 +1,55 @@
+{% extends "katalog/base.html" %}
+
+
+{% block title %}
+    Katalog Gier — Lista gier
+{% endblock %}
+
+
+{% block content %}
+
+    <section>
+        <h2>Lista gier</h2>
+
+        <div class="game-list">
+
+            {% for game in games %}
+
+                <article class="game-card">
+
+                    <h3>
+                        {{ game.title }}
+                    </h3>
+
+                    <div class="game-info">
+
+                        <p>
+                            <strong>Developer:</strong>
+                            {{ game.developer }}
+                        </p>
+
+                        <p>
+                            <strong>Rok wydania:</strong>
+                            {{ game.release_year }}
+                        </p>
+                        
+                        <p>
+                            <strong>Dostępność:</strong>
+
+                            {% if game.dostępność == "Dostępna" %}
+                                Dostępna
+                            {% else %}
+                                Niedostępna
+                            {% endif %}
+                        </p>
+
+                    </div>
+
+                </article>
+
+            {% endfor %}
+
+        </div>
+    </section>
+
+{% endblock %}
